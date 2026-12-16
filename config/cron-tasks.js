@@ -181,8 +181,8 @@ module.exports = {
         const imageUrl = article.featuredImage?.url
   ? article.featuredImage.url.startsWith("http")
     ? article.featuredImage.url
-    : `https://api.themartech.info${article.featuredImage.url}`
-      : "https://themartech.info/logo.png";
+    : `https://api.thefintech.info${article.featuredImage.url}`
+      : "https://thefintech.info/logo.png";
 
 console.log("EMAIL IMAGE:", imageUrl);
 
@@ -191,7 +191,7 @@ console.log("EMAIL IMAGE:", imageUrl);
           'Martech News';
 
         const articleUrl =
-          `https://themartech.info/${article.slug}`;
+          `https://thefintech.info/${article.slug}`;
 
         articleListParts.push(`
 
@@ -476,7 +476,7 @@ ${articleList}
                 sender: {
                   name: 'The Martech',
                   email:
-                    'themartech@themartech.info',
+                    'thefintech@thefintech.info',
                 },
 
                 to: [
